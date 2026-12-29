@@ -101,6 +101,15 @@
   .proj b{font-weight:600;font-size:13.5px}
   .proj span{color:var(--muted);font-size:12.5px;flex:1}
   .proj em{color:#9aa4b6;font-style:normal;font-size:12px}
+  .qr-block{
+    display:flex;align-items:center;gap:14px;
+    margin:24px 0 4px;padding:14px;border:1px solid var(--line);border-radius:16px;background:#fbfcfe;
+  }
+  .qr-block img{width:104px;height:104px;border-radius:8px;background:#fff;flex:0 0 104px}
+  .qr-block .qt{font-size:12.5px;color:var(--muted);line-height:1.55;margin:0}
+  .qr-block .qt b{display:block;color:var(--ink);font-size:13px;margin-bottom:4px}
+  .qr-block .qt a{color:var(--accent);text-decoration:none}
+  .qr-block .qt a:hover{text-decoration:underline}
   .foot{
     text-align:center;color:#98a1b1;font-size:11.5px;margin-top:22px;line-height:1.6;
   }
@@ -135,6 +144,14 @@
           <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-.95 1.83-1.95 3.77-1.95C20.4 8.75 21 11 21 14.1V21h-4v-6.1c0-1.46-.03-3.34-2.04-3.34-2.04 0-2.35 1.59-2.35 3.23V21H9z"/></svg>
         </span>
         <span class="txt">LinkedIn<small data-lang="es">Perfil profesional</small><small data-lang="en">Professional profile</small></span>
+        <span class="arrow">›</span>
+      </a>
+
+      <a class="link" href="portafolio.html">
+        <span class="ico" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="7" width="18" height="13" rx="2.5"/><path d="M9 7V5.5A1.5 1.5 0 0 1 10.5 4h3A1.5 1.5 0 0 1 15 5.5V7"/></svg>
+        </span>
+        <span class="txt"><span data-lang="es">Portafolio</span><span data-lang="en">Portfolio</span><small data-lang="es">Proyectos y trayectoria</small><small data-lang="en">Projects and background</small></span>
         <span class="arrow">›</span>
       </a>
 
@@ -181,6 +198,15 @@
       <a href="https://github.com/Linder-debug/sat-contigo"><b>SAT Contigo</b><span data-lang="es">Acceso digital a trámites con roles</span><span data-lang="en">Digital access to public procedures with roles</span><em>React</em></a>
 
       <a href="https://github.com/Linder-debug/recibo-absurdo-inngest"><b>El recibo absurdo</b><span data-lang="es">Doce patrones de Inngest en un solo flujo</span><span data-lang="en">Twelve Inngest workflow patterns in one flow</span><em>Inngest</em></a>
+    </div>
+
+    <div class="qr-block">
+      <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAQgAAAEIAQMAAACZOPi8AAAABlBMVEUPGzP///+hIdzUAAABE0lEQVR42u2ZsQ7EMAhDrfv/f+Z0IQaiDt3vhXRooyy1wBhH8Ra6J9gnlJGf620t7370Fv90Qgbth0DUUu0S8dD+f+1HMXaxeOTHSg5XzMUjc0Ps/DD1KunVb1T+0Ogqg1Kp/aVbr0alVPDwyGSYVGpeVVD5NLFwpjQiTP6IUmDVZoStF5Vuz6fUmQLbbzcKxSibUUXl072i6qe3iPmhOEhDjQ+WT+NQqs0kRD02xEfzhiU7U6+3NVQbwuIRJ7Vap1L5dI/2Q6e2cqXy6ZjidHqq3Pm2B39rNC6fmkBdLxYgZH89hgGCnl/sjsV0xtyD0X5yy7GyUuH3LxpemeD3c6NyBJ5vH4kiDf8Qqz/u/f498YgvjewgzIw+cokAAAAASUVORK5CYII=" alt="Código QR de linder-debug.github.io" width="104" height="104">
+      <p class="qt">
+        <b>Comparte esta página</b>
+        Escanea el QR o pásale el enlace: <a href="https://linder-debug.github.io">linder-debug.github.io</a>.<br>
+        Para escribirme: <a href="mailto:linder.lopezr@gmail.com">linder.lopezr@gmail.com</a>
+      </p>
     </div>
 
     <p class="foot">
